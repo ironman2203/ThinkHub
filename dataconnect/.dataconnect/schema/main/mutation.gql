@@ -1,0 +1,552 @@
+extend type Mutation {
+  """
+  ✨ Insert a single `GroupMember` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  groupMember_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: GroupMember_Data!
+  ): GroupMember_KeyOutput! @fdc_generated(from: "GroupMember", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `Meetup` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  meetup_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: Meetup_Data!
+  ): Meetup_KeyOutput! @fdc_generated(from: "Meetup", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `StudyGroup` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  studyGroup_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: StudyGroup_Data!
+  ): StudyGroup_KeyOutput! @fdc_generated(from: "StudyGroup", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `Task` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  task_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: Task_Data!
+  ): Task_KeyOutput! @fdc_generated(from: "Task", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert a single `User` into the table and return its key. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  user_insert(
+    """
+    Data object to insert into the table.
+    """
+    data: User_Data!
+  ): User_KeyOutput! @fdc_generated(from: "User", purpose: INSERT_SINGLE)
+  """
+  ✨ Insert `GroupMember` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  groupMember_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [GroupMember_Data!]!
+  ): [GroupMember_KeyOutput!]! @fdc_generated(from: "GroupMember", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `Meetup` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  meetup_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [Meetup_Data!]!
+  ): [Meetup_KeyOutput!]! @fdc_generated(from: "Meetup", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `StudyGroup` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  studyGroup_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [StudyGroup_Data!]!
+  ): [StudyGroup_KeyOutput!]! @fdc_generated(from: "StudyGroup", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `Task` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  task_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [Task_Data!]!
+  ): [Task_KeyOutput!]! @fdc_generated(from: "Task", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert `User` objects into the table and return their keys. Columns not specified in `data` will receive defaults (e.g. `null`).
+  """
+  user_insertMany(
+    """
+    List of data objects to insert into the table.
+    """
+    data: [User_Data!]!
+  ): [User_KeyOutput!]! @fdc_generated(from: "User", purpose: INSERT_MULTIPLE)
+  """
+  ✨ Insert or update a single `GroupMember` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `GroupMember`.
+  """
+  groupMember_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: GroupMember_Data!
+  ): GroupMember_KeyOutput! @fdc_generated(from: "GroupMember", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `Meetup` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Meetup`.
+  """
+  meetup_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: Meetup_Data!
+  ): Meetup_KeyOutput! @fdc_generated(from: "Meetup", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `StudyGroup` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `StudyGroup`.
+  """
+  studyGroup_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: StudyGroup_Data!
+  ): StudyGroup_KeyOutput! @fdc_generated(from: "StudyGroup", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `Task` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Task`.
+  """
+  task_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: Task_Data!
+  ): Task_KeyOutput! @fdc_generated(from: "Task", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update a single `User` into the table, based on the primary key. Returns the key of the newly inserted or existing updated `User`.
+  """
+  user_upsert(
+    """
+    Data object to insert or update if it already exists.
+    """
+    data: User_Data!
+  ): User_KeyOutput! @fdc_generated(from: "User", purpose: UPSERT_SINGLE)
+  """
+  ✨ Insert or update `GroupMember` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `GroupMember`.
+  """
+  groupMember_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [GroupMember_Data!]!
+  ): [GroupMember_KeyOutput!]! @fdc_generated(from: "GroupMember", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `Meetup` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Meetup`.
+  """
+  meetup_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [Meetup_Data!]!
+  ): [Meetup_KeyOutput!]! @fdc_generated(from: "Meetup", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `StudyGroup` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `StudyGroup`.
+  """
+  studyGroup_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [StudyGroup_Data!]!
+  ): [StudyGroup_KeyOutput!]! @fdc_generated(from: "StudyGroup", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `Task` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `Task`.
+  """
+  task_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [Task_Data!]!
+  ): [Task_KeyOutput!]! @fdc_generated(from: "Task", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Insert or update `User` objects into the table, based on the primary key. Returns the key of the newly inserted or existing updated `User`.
+  """
+  user_upsertMany(
+    """
+    List of data objects to insert or update if it already exists.
+    """
+    data: [User_Data!]!
+  ): [User_KeyOutput!]! @fdc_generated(from: "User", purpose: UPSERT_MULTIPLE)
+  """
+  ✨ Update a single `GroupMember` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `GroupMember` or `null` if not found.
+  """
+  groupMember_update(
+    """
+    The key used to identify the object.
+    """
+    key: GroupMember_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: GroupMember_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: GroupMember_Data!
+  ): GroupMember_KeyOutput @fdc_generated(from: "GroupMember", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `Meetup` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `Meetup` or `null` if not found.
+  """
+  meetup_update(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: Meetup_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Meetup_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: Meetup_Data!
+  ): Meetup_KeyOutput @fdc_generated(from: "Meetup", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `StudyGroup` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `StudyGroup` or `null` if not found.
+  """
+  studyGroup_update(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: StudyGroup_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: StudyGroup_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: StudyGroup_Data!
+  ): StudyGroup_KeyOutput @fdc_generated(from: "StudyGroup", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `Task` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `Task` or `null` if not found.
+  """
+  task_update(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: Task_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Task_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: Task_Data!
+  ): Task_KeyOutput @fdc_generated(from: "Task", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update a single `User` based on `id`, `key` or `first`, setting columns specified in `data`. Returns the key of the updated `User` or `null` if not found.
+  """
+  user_update(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: User_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: User_FirstRow
+
+    """
+    Data object containing fields to be updated.
+    """
+    data: User_Data!
+  ): User_KeyOutput @fdc_generated(from: "User", purpose: UPDATE_SINGLE)
+  """
+  ✨ Update `GroupMember` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  groupMember_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: GroupMember_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: GroupMember_Data!
+  ): Int! @fdc_generated(from: "GroupMember", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `Meetup` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  meetup_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: Meetup_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: Meetup_Data!
+  ): Int! @fdc_generated(from: "Meetup", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `StudyGroup` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  studyGroup_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: StudyGroup_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: StudyGroup_Data!
+  ): Int! @fdc_generated(from: "StudyGroup", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `Task` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  task_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: Task_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: Task_Data!
+  ): Int! @fdc_generated(from: "Task", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Update `User` objects matching `where` conditions (or `all`, if true) according to `data`. Returns the number of rows updated.
+  """
+  user_updateMany(
+    """
+    Filter condition to specify which rows to update.
+    """
+    where: User_Filter
+
+    """
+    Set to true to update all rows.
+    """
+    all: Boolean = false
+
+    """
+    Data object containing fields to update.
+    """
+    data: User_Data!
+  ): Int! @fdc_generated(from: "User", purpose: UPDATE_MULTIPLE)
+  """
+  ✨ Delete a single `GroupMember` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  groupMember_delete(
+    """
+    The key used to identify the object.
+    """
+    key: GroupMember_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: GroupMember_FirstRow
+  ): GroupMember_KeyOutput @fdc_generated(from: "GroupMember", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `Meetup` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  meetup_delete(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: Meetup_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Meetup_FirstRow
+  ): Meetup_KeyOutput @fdc_generated(from: "Meetup", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `StudyGroup` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  studyGroup_delete(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: StudyGroup_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: StudyGroup_FirstRow
+  ): StudyGroup_KeyOutput @fdc_generated(from: "StudyGroup", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `Task` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  task_delete(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: Task_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: Task_FirstRow
+  ): Task_KeyOutput @fdc_generated(from: "Task", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete a single `User` based on `id`, `key` or `first` and return its key (or `null` if not found).
+  """
+  user_delete(
+    """
+    The unique ID of the object.
+    """
+    id: UUID
+
+    """
+    The key used to identify the object.
+    """
+    key: User_Key
+
+    """
+    Fetch the first row based on the filters and ordering.
+    """
+    first: User_FirstRow
+  ): User_KeyOutput @fdc_generated(from: "User", purpose: DELETE_SINGLE)
+  """
+  ✨ Delete `GroupMember` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  groupMember_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: GroupMember_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "GroupMember", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `Meetup` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  meetup_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: Meetup_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "Meetup", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `StudyGroup` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  studyGroup_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: StudyGroup_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "StudyGroup", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `Task` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  task_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: Task_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "Task", purpose: DELETE_MULTIPLE)
+  """
+  ✨ Delete `User` objects matching `where` conditions (or `all`, if true). Returns the number of rows deleted.
+  """
+  user_deleteMany(
+    """
+    Filter condition to specify which rows to delete.
+    """
+    where: User_Filter
+
+    """
+    Set to true to delete all rows.
+    """
+    all: Boolean = false
+  ): Int! @fdc_generated(from: "User", purpose: DELETE_MULTIPLE)
+}

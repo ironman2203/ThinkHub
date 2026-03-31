@@ -1,0 +1,47 @@
+type User @table {
+  displayName: String!
+  email: String!
+  university: String!
+  createdAt: Timestamp!
+  photoUrl: String
+  bio: String
+  courses: [String]
+}
+
+type StudyGroup @table {
+  name: String!
+  description: String!
+  createdAt: Timestamp!
+  isPublic: Boolean!
+  creator: User
+  course: String
+}
+
+type GroupMember @table(key: ["user", "studyGroup"]) {
+  joinedAt: Timestamp!
+  role: String!
+  user: User!
+  studyGroup: StudyGroup!
+}
+
+type Task @table {
+  title: String!
+  description: String!
+  status: String!
+  dueDate: Date!
+  createdAt: Timestamp!
+  studyGroup: StudyGroup
+  assignedTo: User
+}
+
+type Meetup @table {
+  title: String!
+  scheduledAt: Timestamp!
+  locationName: String!
+  latitude: Float!
+  longitude: Float!
+  createdAt: Timestamp!
+  studyGroup: StudyGroup
+  organizer: User
+  description: String
+}

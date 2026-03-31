@@ -1,0 +1,85 @@
+name: thinkhub
+description: A collaborative learning platform with AI-powered accountability for students
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Icons
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.1.0
+  flutter_svg: ^2.0.9
+
+  # State Management
+  provider: ^6.1.1
+
+  # Navigation
+  go_router: ^13.0.0
+
+  # Firebase (for backend)
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.16.0
+  cloud_firestore: ^4.14.0
+  firebase_storage: ^11.5.6
+
+  # Authentication
+  google_sign_in: ^6.3.0
+
+  # UI Components
+  flutter_animate: ^4.3.0
+  shimmer: ^3.0.0
+  percent_indicator: ^4.2.3
+
+  # Maps & Location
+  google_maps_flutter: ^2.5.3
+  geolocator: ^11.0.0
+  geocoding: ^2.1.1
+
+  # File handling
+  file_picker: ^8.0.0
+  image_picker: ^1.0.7
+  path_provider: ^2.1.2
+
+  # Date & Time
+  intl: ^0.19.0
+  table_calendar: ^3.0.9
+
+  # HTTP & API
+  http: ^1.2.0
+  dio: ^5.4.0
+
+  # AI - Google Gemini
+  google_generative_ai: ^0.2.0
+
+  # Email Service
+  mailer: ^6.0.1
+
+  # Local Storage
+  shared_preferences: ^2.2.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Utils
+  uuid: ^4.3.3
+  timeago: ^3.6.0
+  url_launcher: ^6.2.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.8
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/illustrations/

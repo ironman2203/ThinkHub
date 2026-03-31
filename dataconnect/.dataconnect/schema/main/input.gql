@@ -1,0 +1,1749 @@
+"""
+✨ `GroupMember_KeyOutput` returns the primary key fields of table type `GroupMember`.
+
+It has the same format as `GroupMember_Key`, but is only used as mutation return value.
+"""
+scalar GroupMember_KeyOutput
+"""
+✨ `Meetup_KeyOutput` returns the primary key fields of table type `Meetup`.
+
+It has the same format as `Meetup_Key`, but is only used as mutation return value.
+"""
+scalar Meetup_KeyOutput
+"""
+✨ `StudyGroup_KeyOutput` returns the primary key fields of table type `StudyGroup`.
+
+It has the same format as `StudyGroup_Key`, but is only used as mutation return value.
+"""
+scalar StudyGroup_KeyOutput
+"""
+✨ `Task_KeyOutput` returns the primary key fields of table type `Task`.
+
+It has the same format as `Task_Key`, but is only used as mutation return value.
+"""
+scalar Task_KeyOutput
+"""
+✨ `User_KeyOutput` returns the primary key fields of table type `User`.
+
+It has the same format as `User_Key`, but is only used as mutation return value.
+"""
+scalar User_KeyOutput
+"""
+✨ Generated data input type for table 'GroupMember'. It includes all necessary fields for creating or upserting rows into table.
+"""
+input GroupMember_Data {
+  """
+  ✨ Generated from Field `GroupMember`.`userId` of type `UUID!`
+  """
+  userId: UUID
+  """
+  ✨ `_expr` server value variant of `userId` (✨ Generated from Field `GroupMember`.`userId` of type `UUID!`)
+  """
+  userId_expr: UUID_Expr
+  """
+  ✨ Generated from Field `GroupMember`.`studyGroupId` of type `UUID!`
+  """
+  studyGroupId: UUID
+  """
+  ✨ `_expr` server value variant of `studyGroupId` (✨ Generated from Field `GroupMember`.`studyGroupId` of type `UUID!`)
+  """
+  studyGroupId_expr: UUID_Expr
+  """
+  ✨ Generated from Field `GroupMember`.`studyGroup` of type `StudyGroup!`
+  """
+  studyGroup: StudyGroup_Key
+  """
+  ✨ Generated from Field `GroupMember`.`user` of type `User!`
+  """
+  user: User_Key
+  """
+  ✨ Generated from Field `GroupMember`.`joinedAt` of type `Timestamp!`
+  """
+  joinedAt: Timestamp
+  """
+  ✨ `_expr` server value variant of `joinedAt` (✨ Generated from Field `GroupMember`.`joinedAt` of type `Timestamp!`)
+  """
+  joinedAt_expr: Timestamp_Expr
+  """
+  ✨ `_time` server value variant of `joinedAt` (✨ Generated from Field `GroupMember`.`joinedAt` of type `Timestamp!`)
+  """
+  joinedAt_time: Timestamp_Relative
+  """
+  ✨ `_update` server value variant of `joinedAt` (✨ Generated from Field `GroupMember`.`joinedAt` of type `Timestamp!`)
+  """
+  joinedAt_update: [Timestamp_Update!]
+  """
+  ✨ Generated from Field `GroupMember`.`role` of type `String!`
+  """
+  role: String
+  """
+  ✨ `_expr` server value variant of `role` (✨ Generated from Field `GroupMember`.`role` of type `String!`)
+  """
+  role_expr: String_Expr
+}
+"""
+✨ Generated filter input type for table 'GroupMember'. This input allows filtering objects using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input GroupMember_Filter {
+  """
+  Apply multiple filter conditions using `AND` logic.
+  """
+  _and: [GroupMember_Filter!]
+  """
+  Negate the result of the provided filter condition.
+  """
+  _not: GroupMember_Filter
+  """
+  Apply multiple filter conditions using `OR` logic.
+  """
+  _or: [GroupMember_Filter!]
+  """
+  ✨ Generated from Field `GroupMember`.`userId` of type `UUID!`
+  """
+  userId: UUID_Filter
+  """
+  ✨ Generated from Field `GroupMember`.`studyGroupId` of type `UUID!`
+  """
+  studyGroupId: UUID_Filter
+  """
+  ✨ Generated from Field `GroupMember`.`studyGroup` of type `StudyGroup!`
+  """
+  studyGroup: StudyGroup_Filter
+  """
+  ✨ Generated from Field `GroupMember`.`user` of type `User!`
+  """
+  user: User_Filter
+  """
+  ✨ Generated from Field `GroupMember`.`joinedAt` of type `Timestamp!`
+  """
+  joinedAt: Timestamp_Filter
+  """
+  ✨ Generated from Field `GroupMember`.`role` of type `String!`
+  """
+  role: String_Filter
+}
+"""
+✨ Generated first-row input type for table 'GroupMember'. This input selects the first row matching the filter criteria, ordered according to the specified conditions.
+"""
+input GroupMember_FirstRow {
+  """
+  Order the result by the specified fields.
+  """
+  orderBy: [GroupMember_Order!]
+  """
+  Filters rows based on the specified conditions.
+  """
+  where: GroupMember_Filter
+}
+"""
+✨ Generated having input type for table 'GroupMember'. This input allows you to filter groups during aggregate queries using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input GroupMember_Having {
+  """
+  Apply multiple Having conditions using `AND` logic.
+  """
+  _and: [GroupMember_Having!]
+  """
+  Whether to apply DISTINCT to the aggregate function.
+  """
+  _distinct: Boolean
+  """
+  Negate the result of the provided Having condition.
+  """
+  _not: GroupMember_Having
+  """
+  Apply multiple Having conditions using `OR` logic.
+  """
+  _or: [GroupMember_Having!]
+  """
+  ✨ Generated from Field `GroupMember`.`_count` of type `Int!`
+  """
+  _count: Int_Filter
+  """
+  ✨ Generated from Field `GroupMember`.`joinedAt_count` of type `Int!`
+  """
+  joinedAt_count: Int_Filter
+  """
+  ✨ Generated from Field `GroupMember`.`role_count` of type `Int!`
+  """
+  role_count: Int_Filter
+  """
+  ✨ Generated from Field `GroupMember`.`studyGroupId_count` of type `Int!`
+  """
+  studyGroupId_count: Int_Filter
+  """
+  ✨ Generated from Field `GroupMember`.`userId_count` of type `Int!`
+  """
+  userId_count: Int_Filter
+  """
+  ✨ Generated from Field `GroupMember`.`joinedAt_min` of type `Timestamp`
+  """
+  joinedAt_min: Timestamp_Filter
+  """
+  ✨ Generated from Field `GroupMember`.`joinedAt_max` of type `Timestamp`
+  """
+  joinedAt_max: Timestamp_Filter
+}
+"""
+✨ Generated key input type for table 'GroupMember'. It represents the primary key fields used to uniquely identify a row in the table.
+"""
+input GroupMember_Key {
+  """
+  ✨ Generated from Field `GroupMember`.`userId` of type `UUID!`
+  """
+  userId: UUID
+  """
+  ✨ `_expr` server value variant of `userId` (✨ Generated from Field `GroupMember`.`userId` of type `UUID!`)
+  """
+  userId_expr: UUID_Expr
+  """
+  ✨ Generated from Field `GroupMember`.`studyGroupId` of type `UUID!`
+  """
+  studyGroupId: UUID
+  """
+  ✨ `_expr` server value variant of `studyGroupId` (✨ Generated from Field `GroupMember`.`studyGroupId` of type `UUID!`)
+  """
+  studyGroupId_expr: UUID_Expr
+}
+"""
+✨ Generated list filter input type for table 'GroupMember'. This input applies filtering logic based on the count or existence of related objects that matches certain criteria.
+"""
+input GroupMember_ListFilter {
+  """
+  The desired number of objects that match the condition (defaults to at least one).
+  """
+  count: Int_Filter = {gt:0}
+  """
+  Condition of the related objects to filter for.
+  """
+  exist: GroupMember_Filter
+}
+"""
+✨ Generated order input type for table 'GroupMember'. This input defines the sorting order of rows in query results based on one or more fields.
+"""
+input GroupMember_Order {
+  """
+  ✨ Generated from Field `GroupMember`.`userId` of type `UUID!`
+  """
+  userId: OrderDirection
+  """
+  ✨ Generated from Field `GroupMember`.`studyGroupId` of type `UUID!`
+  """
+  studyGroupId: OrderDirection
+  """
+  ✨ Generated from Field `GroupMember`.`studyGroup` of type `StudyGroup!`
+  """
+  studyGroup: StudyGroup_Order
+  """
+  ✨ Generated from Field `GroupMember`.`user` of type `User!`
+  """
+  user: User_Order
+  """
+  ✨ Generated from Field `GroupMember`.`joinedAt` of type `Timestamp!`
+  """
+  joinedAt: OrderDirection
+  """
+  ✨ Generated from Field `GroupMember`.`role` of type `String!`
+  """
+  role: OrderDirection
+  """
+  ✨ Generated from Field `GroupMember`.`_count` of type `Int!`
+  """
+  _count: OrderDirection
+  """
+  ✨ Generated from Field `GroupMember`.`joinedAt_count` of type `Int!`
+  """
+  joinedAt_count: OrderDirection
+  """
+  ✨ Generated from Field `GroupMember`.`role_count` of type `Int!`
+  """
+  role_count: OrderDirection
+  """
+  ✨ Generated from Field `GroupMember`.`studyGroupId_count` of type `Int!`
+  """
+  studyGroupId_count: OrderDirection
+  """
+  ✨ Generated from Field `GroupMember`.`userId_count` of type `Int!`
+  """
+  userId_count: OrderDirection
+  """
+  ✨ Generated from Field `GroupMember`.`joinedAt_min` of type `Timestamp`
+  """
+  joinedAt_min: OrderDirection
+  """
+  ✨ Generated from Field `GroupMember`.`joinedAt_max` of type `Timestamp`
+  """
+  joinedAt_max: OrderDirection
+}
+"""
+✨ Generated data input type for table 'Meetup'. It includes all necessary fields for creating or upserting rows into table.
+"""
+input Meetup_Data {
+  """
+  ✨ Generated from Field `Meetup`.`id` of type `UUID!`
+  """
+  id: UUID
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `Meetup`.`id` of type `UUID!`)
+  """
+  id_expr: UUID_Expr
+  """
+  ✨ Generated from Field `Meetup`.`organizerId` of type `UUID`
+  """
+  organizerId: UUID
+  """
+  ✨ `_expr` server value variant of `organizerId` (✨ Generated from Field `Meetup`.`organizerId` of type `UUID`)
+  """
+  organizerId_expr: UUID_Expr
+  """
+  ✨ Generated from Field `Meetup`.`studyGroupId` of type `UUID`
+  """
+  studyGroupId: UUID
+  """
+  ✨ `_expr` server value variant of `studyGroupId` (✨ Generated from Field `Meetup`.`studyGroupId` of type `UUID`)
+  """
+  studyGroupId_expr: UUID_Expr
+  """
+  ✨ Generated from Field `Meetup`.`organizer` of type `User`
+  """
+  organizer: User_Key
+  """
+  ✨ Generated from Field `Meetup`.`studyGroup` of type `StudyGroup`
+  """
+  studyGroup: StudyGroup_Key
+  """
+  ✨ Generated from Field `Meetup`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp
+  """
+  ✨ `_expr` server value variant of `createdAt` (✨ Generated from Field `Meetup`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_expr: Timestamp_Expr
+  """
+  ✨ `_time` server value variant of `createdAt` (✨ Generated from Field `Meetup`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_time: Timestamp_Relative
+  """
+  ✨ `_update` server value variant of `createdAt` (✨ Generated from Field `Meetup`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_update: [Timestamp_Update!]
+  """
+  ✨ Generated from Field `Meetup`.`description` of type `String`
+  """
+  description: String
+  """
+  ✨ `_expr` server value variant of `description` (✨ Generated from Field `Meetup`.`description` of type `String`)
+  """
+  description_expr: String_Expr
+  """
+  ✨ Generated from Field `Meetup`.`latitude` of type `Float!`
+  """
+  latitude: Float
+  """
+  ✨ `_expr` server value variant of `latitude` (✨ Generated from Field `Meetup`.`latitude` of type `Float!`)
+  """
+  latitude_expr: Float_Expr
+  """
+  ✨ `_update` server value variant of `latitude` (✨ Generated from Field `Meetup`.`latitude` of type `Float!`)
+  """
+  latitude_update: [Float_Update!]
+  """
+  ✨ Generated from Field `Meetup`.`locationName` of type `String!`
+  """
+  locationName: String
+  """
+  ✨ `_expr` server value variant of `locationName` (✨ Generated from Field `Meetup`.`locationName` of type `String!`)
+  """
+  locationName_expr: String_Expr
+  """
+  ✨ Generated from Field `Meetup`.`longitude` of type `Float!`
+  """
+  longitude: Float
+  """
+  ✨ `_expr` server value variant of `longitude` (✨ Generated from Field `Meetup`.`longitude` of type `Float!`)
+  """
+  longitude_expr: Float_Expr
+  """
+  ✨ `_update` server value variant of `longitude` (✨ Generated from Field `Meetup`.`longitude` of type `Float!`)
+  """
+  longitude_update: [Float_Update!]
+  """
+  ✨ Generated from Field `Meetup`.`scheduledAt` of type `Timestamp!`
+  """
+  scheduledAt: Timestamp
+  """
+  ✨ `_expr` server value variant of `scheduledAt` (✨ Generated from Field `Meetup`.`scheduledAt` of type `Timestamp!`)
+  """
+  scheduledAt_expr: Timestamp_Expr
+  """
+  ✨ `_time` server value variant of `scheduledAt` (✨ Generated from Field `Meetup`.`scheduledAt` of type `Timestamp!`)
+  """
+  scheduledAt_time: Timestamp_Relative
+  """
+  ✨ `_update` server value variant of `scheduledAt` (✨ Generated from Field `Meetup`.`scheduledAt` of type `Timestamp!`)
+  """
+  scheduledAt_update: [Timestamp_Update!]
+  """
+  ✨ Generated from Field `Meetup`.`title` of type `String!`
+  """
+  title: String
+  """
+  ✨ `_expr` server value variant of `title` (✨ Generated from Field `Meetup`.`title` of type `String!`)
+  """
+  title_expr: String_Expr
+}
+"""
+✨ Generated filter input type for table 'Meetup'. This input allows filtering objects using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input Meetup_Filter {
+  """
+  Apply multiple filter conditions using `AND` logic.
+  """
+  _and: [Meetup_Filter!]
+  """
+  Negate the result of the provided filter condition.
+  """
+  _not: Meetup_Filter
+  """
+  Apply multiple filter conditions using `OR` logic.
+  """
+  _or: [Meetup_Filter!]
+  """
+  ✨ Generated from Field `Meetup`.`id` of type `UUID!`
+  """
+  id: UUID_Filter
+  """
+  ✨ Generated from Field `Meetup`.`organizerId` of type `UUID`
+  """
+  organizerId: UUID_Filter
+  """
+  ✨ Generated from Field `Meetup`.`studyGroupId` of type `UUID`
+  """
+  studyGroupId: UUID_Filter
+  """
+  ✨ Generated from Field `Meetup`.`organizer` of type `User`
+  """
+  organizer: User_Filter
+  """
+  ✨ Generated from Field `Meetup`.`studyGroup` of type `StudyGroup`
+  """
+  studyGroup: StudyGroup_Filter
+  """
+  ✨ Generated from Field `Meetup`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp_Filter
+  """
+  ✨ Generated from Field `Meetup`.`description` of type `String`
+  """
+  description: String_Filter
+  """
+  ✨ Generated from Field `Meetup`.`latitude` of type `Float!`
+  """
+  latitude: Float_Filter
+  """
+  ✨ Generated from Field `Meetup`.`locationName` of type `String!`
+  """
+  locationName: String_Filter
+  """
+  ✨ Generated from Field `Meetup`.`longitude` of type `Float!`
+  """
+  longitude: Float_Filter
+  """
+  ✨ Generated from Field `Meetup`.`scheduledAt` of type `Timestamp!`
+  """
+  scheduledAt: Timestamp_Filter
+  """
+  ✨ Generated from Field `Meetup`.`title` of type `String!`
+  """
+  title: String_Filter
+}
+"""
+✨ Generated first-row input type for table 'Meetup'. This input selects the first row matching the filter criteria, ordered according to the specified conditions.
+"""
+input Meetup_FirstRow {
+  """
+  Order the result by the specified fields.
+  """
+  orderBy: [Meetup_Order!]
+  """
+  Filters rows based on the specified conditions.
+  """
+  where: Meetup_Filter
+}
+"""
+✨ Generated having input type for table 'Meetup'. This input allows you to filter groups during aggregate queries using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input Meetup_Having {
+  """
+  Apply multiple Having conditions using `AND` logic.
+  """
+  _and: [Meetup_Having!]
+  """
+  Whether to apply DISTINCT to the aggregate function.
+  """
+  _distinct: Boolean
+  """
+  Negate the result of the provided Having condition.
+  """
+  _not: Meetup_Having
+  """
+  Apply multiple Having conditions using `OR` logic.
+  """
+  _or: [Meetup_Having!]
+  """
+  ✨ Generated from Field `Meetup`.`_count` of type `Int!`
+  """
+  _count: Int_Filter
+  """
+  ✨ Generated from Field `Meetup`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: Int_Filter
+  """
+  ✨ Generated from Field `Meetup`.`description_count` of type `Int!`
+  """
+  description_count: Int_Filter
+  """
+  ✨ Generated from Field `Meetup`.`id_count` of type `Int!`
+  """
+  id_count: Int_Filter
+  """
+  ✨ Generated from Field `Meetup`.`latitude_count` of type `Int!`
+  """
+  latitude_count: Int_Filter
+  """
+  ✨ Generated from Field `Meetup`.`locationName_count` of type `Int!`
+  """
+  locationName_count: Int_Filter
+  """
+  ✨ Generated from Field `Meetup`.`longitude_count` of type `Int!`
+  """
+  longitude_count: Int_Filter
+  """
+  ✨ Generated from Field `Meetup`.`organizerId_count` of type `Int!`
+  """
+  organizerId_count: Int_Filter
+  """
+  ✨ Generated from Field `Meetup`.`scheduledAt_count` of type `Int!`
+  """
+  scheduledAt_count: Int_Filter
+  """
+  ✨ Generated from Field `Meetup`.`studyGroupId_count` of type `Int!`
+  """
+  studyGroupId_count: Int_Filter
+  """
+  ✨ Generated from Field `Meetup`.`title_count` of type `Int!`
+  """
+  title_count: Int_Filter
+  """
+  ✨ Generated from Field `Meetup`.`latitude_sum` of type `Float`
+  """
+  latitude_sum: Float_Filter
+  """
+  ✨ Generated from Field `Meetup`.`longitude_sum` of type `Float`
+  """
+  longitude_sum: Float_Filter
+  """
+  ✨ Generated from Field `Meetup`.`latitude_avg` of type `Float`
+  """
+  latitude_avg: Float_Filter
+  """
+  ✨ Generated from Field `Meetup`.`longitude_avg` of type `Float`
+  """
+  longitude_avg: Float_Filter
+  """
+  ✨ Generated from Field `Meetup`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: Timestamp_Filter
+  """
+  ✨ Generated from Field `Meetup`.`latitude_min` of type `Float`
+  """
+  latitude_min: Float_Filter
+  """
+  ✨ Generated from Field `Meetup`.`longitude_min` of type `Float`
+  """
+  longitude_min: Float_Filter
+  """
+  ✨ Generated from Field `Meetup`.`scheduledAt_min` of type `Timestamp`
+  """
+  scheduledAt_min: Timestamp_Filter
+  """
+  ✨ Generated from Field `Meetup`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: Timestamp_Filter
+  """
+  ✨ Generated from Field `Meetup`.`latitude_max` of type `Float`
+  """
+  latitude_max: Float_Filter
+  """
+  ✨ Generated from Field `Meetup`.`longitude_max` of type `Float`
+  """
+  longitude_max: Float_Filter
+  """
+  ✨ Generated from Field `Meetup`.`scheduledAt_max` of type `Timestamp`
+  """
+  scheduledAt_max: Timestamp_Filter
+}
+"""
+✨ Generated key input type for table 'Meetup'. It represents the primary key fields used to uniquely identify a row in the table.
+"""
+input Meetup_Key {
+  """
+  ✨ Generated from Field `Meetup`.`id` of type `UUID!`
+  """
+  id: UUID
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `Meetup`.`id` of type `UUID!`)
+  """
+  id_expr: UUID_Expr
+}
+"""
+✨ Generated list filter input type for table 'Meetup'. This input applies filtering logic based on the count or existence of related objects that matches certain criteria.
+"""
+input Meetup_ListFilter {
+  """
+  The desired number of objects that match the condition (defaults to at least one).
+  """
+  count: Int_Filter = {gt:0}
+  """
+  Condition of the related objects to filter for.
+  """
+  exist: Meetup_Filter
+}
+"""
+✨ Generated order input type for table 'Meetup'. This input defines the sorting order of rows in query results based on one or more fields.
+"""
+input Meetup_Order {
+  """
+  ✨ Generated from Field `Meetup`.`id` of type `UUID!`
+  """
+  id: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`organizerId` of type `UUID`
+  """
+  organizerId: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`studyGroupId` of type `UUID`
+  """
+  studyGroupId: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`organizer` of type `User`
+  """
+  organizer: User_Order
+  """
+  ✨ Generated from Field `Meetup`.`studyGroup` of type `StudyGroup`
+  """
+  studyGroup: StudyGroup_Order
+  """
+  ✨ Generated from Field `Meetup`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`description` of type `String`
+  """
+  description: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`latitude` of type `Float!`
+  """
+  latitude: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`locationName` of type `String!`
+  """
+  locationName: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`longitude` of type `Float!`
+  """
+  longitude: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`scheduledAt` of type `Timestamp!`
+  """
+  scheduledAt: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`title` of type `String!`
+  """
+  title: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`_count` of type `Int!`
+  """
+  _count: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`description_count` of type `Int!`
+  """
+  description_count: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`id_count` of type `Int!`
+  """
+  id_count: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`latitude_count` of type `Int!`
+  """
+  latitude_count: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`locationName_count` of type `Int!`
+  """
+  locationName_count: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`longitude_count` of type `Int!`
+  """
+  longitude_count: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`organizerId_count` of type `Int!`
+  """
+  organizerId_count: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`scheduledAt_count` of type `Int!`
+  """
+  scheduledAt_count: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`studyGroupId_count` of type `Int!`
+  """
+  studyGroupId_count: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`title_count` of type `Int!`
+  """
+  title_count: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`latitude_sum` of type `Float`
+  """
+  latitude_sum: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`longitude_sum` of type `Float`
+  """
+  longitude_sum: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`latitude_avg` of type `Float`
+  """
+  latitude_avg: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`longitude_avg` of type `Float`
+  """
+  longitude_avg: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`latitude_min` of type `Float`
+  """
+  latitude_min: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`longitude_min` of type `Float`
+  """
+  longitude_min: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`scheduledAt_min` of type `Timestamp`
+  """
+  scheduledAt_min: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`latitude_max` of type `Float`
+  """
+  latitude_max: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`longitude_max` of type `Float`
+  """
+  longitude_max: OrderDirection
+  """
+  ✨ Generated from Field `Meetup`.`scheduledAt_max` of type `Timestamp`
+  """
+  scheduledAt_max: OrderDirection
+}
+"""
+✨ Generated data input type for table 'StudyGroup'. It includes all necessary fields for creating or upserting rows into table.
+"""
+input StudyGroup_Data {
+  """
+  ✨ Generated from Field `StudyGroup`.`id` of type `UUID!`
+  """
+  id: UUID
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `StudyGroup`.`id` of type `UUID!`)
+  """
+  id_expr: UUID_Expr
+  """
+  ✨ Generated from Field `StudyGroup`.`creatorId` of type `UUID`
+  """
+  creatorId: UUID
+  """
+  ✨ `_expr` server value variant of `creatorId` (✨ Generated from Field `StudyGroup`.`creatorId` of type `UUID`)
+  """
+  creatorId_expr: UUID_Expr
+  """
+  ✨ Generated from Field `StudyGroup`.`creator` of type `User`
+  """
+  creator: User_Key
+  """
+  ✨ Generated from Field `StudyGroup`.`course` of type `String`
+  """
+  course: String
+  """
+  ✨ `_expr` server value variant of `course` (✨ Generated from Field `StudyGroup`.`course` of type `String`)
+  """
+  course_expr: String_Expr
+  """
+  ✨ Generated from Field `StudyGroup`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp
+  """
+  ✨ `_expr` server value variant of `createdAt` (✨ Generated from Field `StudyGroup`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_expr: Timestamp_Expr
+  """
+  ✨ `_time` server value variant of `createdAt` (✨ Generated from Field `StudyGroup`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_time: Timestamp_Relative
+  """
+  ✨ `_update` server value variant of `createdAt` (✨ Generated from Field `StudyGroup`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_update: [Timestamp_Update!]
+  """
+  ✨ Generated from Field `StudyGroup`.`description` of type `String!`
+  """
+  description: String
+  """
+  ✨ `_expr` server value variant of `description` (✨ Generated from Field `StudyGroup`.`description` of type `String!`)
+  """
+  description_expr: String_Expr
+  """
+  ✨ Generated from Field `StudyGroup`.`isPublic` of type `Boolean!`
+  """
+  isPublic: Boolean
+  """
+  ✨ `_expr` server value variant of `isPublic` (✨ Generated from Field `StudyGroup`.`isPublic` of type `Boolean!`)
+  """
+  isPublic_expr: Boolean_Expr
+  """
+  ✨ Generated from Field `StudyGroup`.`name` of type `String!`
+  """
+  name: String
+  """
+  ✨ `_expr` server value variant of `name` (✨ Generated from Field `StudyGroup`.`name` of type `String!`)
+  """
+  name_expr: String_Expr
+}
+"""
+✨ Generated filter input type for table 'StudyGroup'. This input allows filtering objects using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input StudyGroup_Filter {
+  """
+  Apply multiple filter conditions using `AND` logic.
+  """
+  _and: [StudyGroup_Filter!]
+  """
+  Negate the result of the provided filter condition.
+  """
+  _not: StudyGroup_Filter
+  """
+  Apply multiple filter conditions using `OR` logic.
+  """
+  _or: [StudyGroup_Filter!]
+  """
+  ✨ Generated from Field `StudyGroup`.`id` of type `UUID!`
+  """
+  id: UUID_Filter
+  """
+  ✨ Generated from Field `StudyGroup`.`creatorId` of type `UUID`
+  """
+  creatorId: UUID_Filter
+  """
+  ✨ Generated from Field `StudyGroup`.`creator` of type `User`
+  """
+  creator: User_Filter
+  """
+  ✨ Generated from Field `StudyGroup`.`course` of type `String`
+  """
+  course: String_Filter
+  """
+  ✨ Generated from Field `StudyGroup`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp_Filter
+  """
+  ✨ Generated from Field `StudyGroup`.`description` of type `String!`
+  """
+  description: String_Filter
+  """
+  ✨ Generated from Field `StudyGroup`.`isPublic` of type `Boolean!`
+  """
+  isPublic: Boolean_Filter
+  """
+  ✨ Generated from Field `StudyGroup`.`name` of type `String!`
+  """
+  name: String_Filter
+  """
+  ✨ Generated from Field `StudyGroup`.`groupMembers_on_studyGroup` of type `[GroupMember!]!`
+  """
+  groupMembers_on_studyGroup: GroupMember_ListFilter
+  """
+  ✨ Generated from Field `StudyGroup`.`meetups_on_studyGroup` of type `[Meetup!]!`
+  """
+  meetups_on_studyGroup: Meetup_ListFilter
+  """
+  ✨ Generated from Field `StudyGroup`.`tasks_on_studyGroup` of type `[Task!]!`
+  """
+  tasks_on_studyGroup: Task_ListFilter
+  """
+  ✨ Generated from Field `StudyGroup`.`users_via_GroupMember` of type `[User!]!`
+  """
+  users_via_GroupMember: User_ListFilter
+}
+"""
+✨ Generated first-row input type for table 'StudyGroup'. This input selects the first row matching the filter criteria, ordered according to the specified conditions.
+"""
+input StudyGroup_FirstRow {
+  """
+  Order the result by the specified fields.
+  """
+  orderBy: [StudyGroup_Order!]
+  """
+  Filters rows based on the specified conditions.
+  """
+  where: StudyGroup_Filter
+}
+"""
+✨ Generated having input type for table 'StudyGroup'. This input allows you to filter groups during aggregate queries using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input StudyGroup_Having {
+  """
+  Apply multiple Having conditions using `AND` logic.
+  """
+  _and: [StudyGroup_Having!]
+  """
+  Whether to apply DISTINCT to the aggregate function.
+  """
+  _distinct: Boolean
+  """
+  Negate the result of the provided Having condition.
+  """
+  _not: StudyGroup_Having
+  """
+  Apply multiple Having conditions using `OR` logic.
+  """
+  _or: [StudyGroup_Having!]
+  """
+  ✨ Generated from Field `StudyGroup`.`_count` of type `Int!`
+  """
+  _count: Int_Filter
+  """
+  ✨ Generated from Field `StudyGroup`.`course_count` of type `Int!`
+  """
+  course_count: Int_Filter
+  """
+  ✨ Generated from Field `StudyGroup`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: Int_Filter
+  """
+  ✨ Generated from Field `StudyGroup`.`creatorId_count` of type `Int!`
+  """
+  creatorId_count: Int_Filter
+  """
+  ✨ Generated from Field `StudyGroup`.`description_count` of type `Int!`
+  """
+  description_count: Int_Filter
+  """
+  ✨ Generated from Field `StudyGroup`.`id_count` of type `Int!`
+  """
+  id_count: Int_Filter
+  """
+  ✨ Generated from Field `StudyGroup`.`isPublic_count` of type `Int!`
+  """
+  isPublic_count: Int_Filter
+  """
+  ✨ Generated from Field `StudyGroup`.`name_count` of type `Int!`
+  """
+  name_count: Int_Filter
+  """
+  ✨ Generated from Field `StudyGroup`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: Timestamp_Filter
+  """
+  ✨ Generated from Field `StudyGroup`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: Timestamp_Filter
+}
+"""
+✨ Generated key input type for table 'StudyGroup'. It represents the primary key fields used to uniquely identify a row in the table.
+"""
+input StudyGroup_Key {
+  """
+  ✨ Generated from Field `StudyGroup`.`id` of type `UUID!`
+  """
+  id: UUID
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `StudyGroup`.`id` of type `UUID!`)
+  """
+  id_expr: UUID_Expr
+}
+"""
+✨ Generated list filter input type for table 'StudyGroup'. This input applies filtering logic based on the count or existence of related objects that matches certain criteria.
+"""
+input StudyGroup_ListFilter {
+  """
+  The desired number of objects that match the condition (defaults to at least one).
+  """
+  count: Int_Filter = {gt:0}
+  """
+  Condition of the related objects to filter for.
+  """
+  exist: StudyGroup_Filter
+}
+"""
+✨ Generated order input type for table 'StudyGroup'. This input defines the sorting order of rows in query results based on one or more fields.
+"""
+input StudyGroup_Order {
+  """
+  ✨ Generated from Field `StudyGroup`.`id` of type `UUID!`
+  """
+  id: OrderDirection
+  """
+  ✨ Generated from Field `StudyGroup`.`creatorId` of type `UUID`
+  """
+  creatorId: OrderDirection
+  """
+  ✨ Generated from Field `StudyGroup`.`creator` of type `User`
+  """
+  creator: User_Order
+  """
+  ✨ Generated from Field `StudyGroup`.`course` of type `String`
+  """
+  course: OrderDirection
+  """
+  ✨ Generated from Field `StudyGroup`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: OrderDirection
+  """
+  ✨ Generated from Field `StudyGroup`.`description` of type `String!`
+  """
+  description: OrderDirection
+  """
+  ✨ Generated from Field `StudyGroup`.`isPublic` of type `Boolean!`
+  """
+  isPublic: OrderDirection
+  """
+  ✨ Generated from Field `StudyGroup`.`name` of type `String!`
+  """
+  name: OrderDirection
+  """
+  ✨ Generated from Field `StudyGroup`.`_count` of type `Int!`
+  """
+  _count: OrderDirection
+  """
+  ✨ Generated from Field `StudyGroup`.`course_count` of type `Int!`
+  """
+  course_count: OrderDirection
+  """
+  ✨ Generated from Field `StudyGroup`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: OrderDirection
+  """
+  ✨ Generated from Field `StudyGroup`.`creatorId_count` of type `Int!`
+  """
+  creatorId_count: OrderDirection
+  """
+  ✨ Generated from Field `StudyGroup`.`description_count` of type `Int!`
+  """
+  description_count: OrderDirection
+  """
+  ✨ Generated from Field `StudyGroup`.`id_count` of type `Int!`
+  """
+  id_count: OrderDirection
+  """
+  ✨ Generated from Field `StudyGroup`.`isPublic_count` of type `Int!`
+  """
+  isPublic_count: OrderDirection
+  """
+  ✨ Generated from Field `StudyGroup`.`name_count` of type `Int!`
+  """
+  name_count: OrderDirection
+  """
+  ✨ Generated from Field `StudyGroup`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: OrderDirection
+  """
+  ✨ Generated from Field `StudyGroup`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: OrderDirection
+}
+"""
+✨ Generated data input type for table 'Task'. It includes all necessary fields for creating or upserting rows into table.
+"""
+input Task_Data {
+  """
+  ✨ Generated from Field `Task`.`id` of type `UUID!`
+  """
+  id: UUID
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `Task`.`id` of type `UUID!`)
+  """
+  id_expr: UUID_Expr
+  """
+  ✨ Generated from Field `Task`.`assignedToId` of type `UUID`
+  """
+  assignedToId: UUID
+  """
+  ✨ `_expr` server value variant of `assignedToId` (✨ Generated from Field `Task`.`assignedToId` of type `UUID`)
+  """
+  assignedToId_expr: UUID_Expr
+  """
+  ✨ Generated from Field `Task`.`studyGroupId` of type `UUID`
+  """
+  studyGroupId: UUID
+  """
+  ✨ `_expr` server value variant of `studyGroupId` (✨ Generated from Field `Task`.`studyGroupId` of type `UUID`)
+  """
+  studyGroupId_expr: UUID_Expr
+  """
+  ✨ Generated from Field `Task`.`assignedTo` of type `User`
+  """
+  assignedTo: User_Key
+  """
+  ✨ Generated from Field `Task`.`studyGroup` of type `StudyGroup`
+  """
+  studyGroup: StudyGroup_Key
+  """
+  ✨ Generated from Field `Task`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp
+  """
+  ✨ `_expr` server value variant of `createdAt` (✨ Generated from Field `Task`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_expr: Timestamp_Expr
+  """
+  ✨ `_time` server value variant of `createdAt` (✨ Generated from Field `Task`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_time: Timestamp_Relative
+  """
+  ✨ `_update` server value variant of `createdAt` (✨ Generated from Field `Task`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_update: [Timestamp_Update!]
+  """
+  ✨ Generated from Field `Task`.`description` of type `String!`
+  """
+  description: String
+  """
+  ✨ `_expr` server value variant of `description` (✨ Generated from Field `Task`.`description` of type `String!`)
+  """
+  description_expr: String_Expr
+  """
+  ✨ Generated from Field `Task`.`dueDate` of type `Date!`
+  """
+  dueDate: Date
+  """
+  ✨ `_date` server value variant of `dueDate` (✨ Generated from Field `Task`.`dueDate` of type `Date!`)
+  """
+  dueDate_date: Date_Relative
+  """
+  ✨ `_expr` server value variant of `dueDate` (✨ Generated from Field `Task`.`dueDate` of type `Date!`)
+  """
+  dueDate_expr: Date_Expr
+  """
+  ✨ `_update` server value variant of `dueDate` (✨ Generated from Field `Task`.`dueDate` of type `Date!`)
+  """
+  dueDate_update: [Date_Update!]
+  """
+  ✨ Generated from Field `Task`.`status` of type `String!`
+  """
+  status: String
+  """
+  ✨ `_expr` server value variant of `status` (✨ Generated from Field `Task`.`status` of type `String!`)
+  """
+  status_expr: String_Expr
+  """
+  ✨ Generated from Field `Task`.`title` of type `String!`
+  """
+  title: String
+  """
+  ✨ `_expr` server value variant of `title` (✨ Generated from Field `Task`.`title` of type `String!`)
+  """
+  title_expr: String_Expr
+}
+"""
+✨ Generated filter input type for table 'Task'. This input allows filtering objects using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input Task_Filter {
+  """
+  Apply multiple filter conditions using `AND` logic.
+  """
+  _and: [Task_Filter!]
+  """
+  Negate the result of the provided filter condition.
+  """
+  _not: Task_Filter
+  """
+  Apply multiple filter conditions using `OR` logic.
+  """
+  _or: [Task_Filter!]
+  """
+  ✨ Generated from Field `Task`.`id` of type `UUID!`
+  """
+  id: UUID_Filter
+  """
+  ✨ Generated from Field `Task`.`assignedToId` of type `UUID`
+  """
+  assignedToId: UUID_Filter
+  """
+  ✨ Generated from Field `Task`.`studyGroupId` of type `UUID`
+  """
+  studyGroupId: UUID_Filter
+  """
+  ✨ Generated from Field `Task`.`assignedTo` of type `User`
+  """
+  assignedTo: User_Filter
+  """
+  ✨ Generated from Field `Task`.`studyGroup` of type `StudyGroup`
+  """
+  studyGroup: StudyGroup_Filter
+  """
+  ✨ Generated from Field `Task`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp_Filter
+  """
+  ✨ Generated from Field `Task`.`description` of type `String!`
+  """
+  description: String_Filter
+  """
+  ✨ Generated from Field `Task`.`dueDate` of type `Date!`
+  """
+  dueDate: Date_Filter
+  """
+  ✨ Generated from Field `Task`.`status` of type `String!`
+  """
+  status: String_Filter
+  """
+  ✨ Generated from Field `Task`.`title` of type `String!`
+  """
+  title: String_Filter
+}
+"""
+✨ Generated first-row input type for table 'Task'. This input selects the first row matching the filter criteria, ordered according to the specified conditions.
+"""
+input Task_FirstRow {
+  """
+  Order the result by the specified fields.
+  """
+  orderBy: [Task_Order!]
+  """
+  Filters rows based on the specified conditions.
+  """
+  where: Task_Filter
+}
+"""
+✨ Generated having input type for table 'Task'. This input allows you to filter groups during aggregate queries using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input Task_Having {
+  """
+  Apply multiple Having conditions using `AND` logic.
+  """
+  _and: [Task_Having!]
+  """
+  Whether to apply DISTINCT to the aggregate function.
+  """
+  _distinct: Boolean
+  """
+  Negate the result of the provided Having condition.
+  """
+  _not: Task_Having
+  """
+  Apply multiple Having conditions using `OR` logic.
+  """
+  _or: [Task_Having!]
+  """
+  ✨ Generated from Field `Task`.`_count` of type `Int!`
+  """
+  _count: Int_Filter
+  """
+  ✨ Generated from Field `Task`.`assignedToId_count` of type `Int!`
+  """
+  assignedToId_count: Int_Filter
+  """
+  ✨ Generated from Field `Task`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: Int_Filter
+  """
+  ✨ Generated from Field `Task`.`description_count` of type `Int!`
+  """
+  description_count: Int_Filter
+  """
+  ✨ Generated from Field `Task`.`dueDate_count` of type `Int!`
+  """
+  dueDate_count: Int_Filter
+  """
+  ✨ Generated from Field `Task`.`id_count` of type `Int!`
+  """
+  id_count: Int_Filter
+  """
+  ✨ Generated from Field `Task`.`status_count` of type `Int!`
+  """
+  status_count: Int_Filter
+  """
+  ✨ Generated from Field `Task`.`studyGroupId_count` of type `Int!`
+  """
+  studyGroupId_count: Int_Filter
+  """
+  ✨ Generated from Field `Task`.`title_count` of type `Int!`
+  """
+  title_count: Int_Filter
+  """
+  ✨ Generated from Field `Task`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: Timestamp_Filter
+  """
+  ✨ Generated from Field `Task`.`dueDate_min` of type `Date`
+  """
+  dueDate_min: Date_Filter
+  """
+  ✨ Generated from Field `Task`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: Timestamp_Filter
+  """
+  ✨ Generated from Field `Task`.`dueDate_max` of type `Date`
+  """
+  dueDate_max: Date_Filter
+}
+"""
+✨ Generated key input type for table 'Task'. It represents the primary key fields used to uniquely identify a row in the table.
+"""
+input Task_Key {
+  """
+  ✨ Generated from Field `Task`.`id` of type `UUID!`
+  """
+  id: UUID
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `Task`.`id` of type `UUID!`)
+  """
+  id_expr: UUID_Expr
+}
+"""
+✨ Generated list filter input type for table 'Task'. This input applies filtering logic based on the count or existence of related objects that matches certain criteria.
+"""
+input Task_ListFilter {
+  """
+  The desired number of objects that match the condition (defaults to at least one).
+  """
+  count: Int_Filter = {gt:0}
+  """
+  Condition of the related objects to filter for.
+  """
+  exist: Task_Filter
+}
+"""
+✨ Generated order input type for table 'Task'. This input defines the sorting order of rows in query results based on one or more fields.
+"""
+input Task_Order {
+  """
+  ✨ Generated from Field `Task`.`id` of type `UUID!`
+  """
+  id: OrderDirection
+  """
+  ✨ Generated from Field `Task`.`assignedToId` of type `UUID`
+  """
+  assignedToId: OrderDirection
+  """
+  ✨ Generated from Field `Task`.`studyGroupId` of type `UUID`
+  """
+  studyGroupId: OrderDirection
+  """
+  ✨ Generated from Field `Task`.`assignedTo` of type `User`
+  """
+  assignedTo: User_Order
+  """
+  ✨ Generated from Field `Task`.`studyGroup` of type `StudyGroup`
+  """
+  studyGroup: StudyGroup_Order
+  """
+  ✨ Generated from Field `Task`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: OrderDirection
+  """
+  ✨ Generated from Field `Task`.`description` of type `String!`
+  """
+  description: OrderDirection
+  """
+  ✨ Generated from Field `Task`.`dueDate` of type `Date!`
+  """
+  dueDate: OrderDirection
+  """
+  ✨ Generated from Field `Task`.`status` of type `String!`
+  """
+  status: OrderDirection
+  """
+  ✨ Generated from Field `Task`.`title` of type `String!`
+  """
+  title: OrderDirection
+  """
+  ✨ Generated from Field `Task`.`_count` of type `Int!`
+  """
+  _count: OrderDirection
+  """
+  ✨ Generated from Field `Task`.`assignedToId_count` of type `Int!`
+  """
+  assignedToId_count: OrderDirection
+  """
+  ✨ Generated from Field `Task`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: OrderDirection
+  """
+  ✨ Generated from Field `Task`.`description_count` of type `Int!`
+  """
+  description_count: OrderDirection
+  """
+  ✨ Generated from Field `Task`.`dueDate_count` of type `Int!`
+  """
+  dueDate_count: OrderDirection
+  """
+  ✨ Generated from Field `Task`.`id_count` of type `Int!`
+  """
+  id_count: OrderDirection
+  """
+  ✨ Generated from Field `Task`.`status_count` of type `Int!`
+  """
+  status_count: OrderDirection
+  """
+  ✨ Generated from Field `Task`.`studyGroupId_count` of type `Int!`
+  """
+  studyGroupId_count: OrderDirection
+  """
+  ✨ Generated from Field `Task`.`title_count` of type `Int!`
+  """
+  title_count: OrderDirection
+  """
+  ✨ Generated from Field `Task`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: OrderDirection
+  """
+  ✨ Generated from Field `Task`.`dueDate_min` of type `Date`
+  """
+  dueDate_min: OrderDirection
+  """
+  ✨ Generated from Field `Task`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: OrderDirection
+  """
+  ✨ Generated from Field `Task`.`dueDate_max` of type `Date`
+  """
+  dueDate_max: OrderDirection
+}
+"""
+✨ Generated data input type for table 'User'. It includes all necessary fields for creating or upserting rows into table.
+"""
+input User_Data {
+  """
+  ✨ Generated from Field `User`.`id` of type `UUID!`
+  """
+  id: UUID
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `User`.`id` of type `UUID!`)
+  """
+  id_expr: UUID_Expr
+  """
+  ✨ Generated from Field `User`.`bio` of type `String`
+  """
+  bio: String
+  """
+  ✨ `_expr` server value variant of `bio` (✨ Generated from Field `User`.`bio` of type `String`)
+  """
+  bio_expr: String_Expr
+  """
+  ✨ Generated from Field `User`.`courses` of type `[String]`
+  """
+  courses: [String!]
+  """
+  ✨ `_update` server value variant of `courses` (✨ Generated from Field `User`.`courses` of type `[String]`)
+  """
+  courses_update: [String_ListUpdate!]
+  """
+  ✨ Generated from Field `User`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp
+  """
+  ✨ `_expr` server value variant of `createdAt` (✨ Generated from Field `User`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_expr: Timestamp_Expr
+  """
+  ✨ `_time` server value variant of `createdAt` (✨ Generated from Field `User`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_time: Timestamp_Relative
+  """
+  ✨ `_update` server value variant of `createdAt` (✨ Generated from Field `User`.`createdAt` of type `Timestamp!`)
+  """
+  createdAt_update: [Timestamp_Update!]
+  """
+  ✨ Generated from Field `User`.`displayName` of type `String!`
+  """
+  displayName: String
+  """
+  ✨ `_expr` server value variant of `displayName` (✨ Generated from Field `User`.`displayName` of type `String!`)
+  """
+  displayName_expr: String_Expr
+  """
+  ✨ Generated from Field `User`.`email` of type `String!`
+  """
+  email: String
+  """
+  ✨ `_expr` server value variant of `email` (✨ Generated from Field `User`.`email` of type `String!`)
+  """
+  email_expr: String_Expr
+  """
+  ✨ Generated from Field `User`.`photoUrl` of type `String`
+  """
+  photoUrl: String
+  """
+  ✨ `_expr` server value variant of `photoUrl` (✨ Generated from Field `User`.`photoUrl` of type `String`)
+  """
+  photoUrl_expr: String_Expr
+  """
+  ✨ Generated from Field `User`.`university` of type `String!`
+  """
+  university: String
+  """
+  ✨ `_expr` server value variant of `university` (✨ Generated from Field `User`.`university` of type `String!`)
+  """
+  university_expr: String_Expr
+}
+"""
+✨ Generated filter input type for table 'User'. This input allows filtering objects using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input User_Filter {
+  """
+  Apply multiple filter conditions using `AND` logic.
+  """
+  _and: [User_Filter!]
+  """
+  Negate the result of the provided filter condition.
+  """
+  _not: User_Filter
+  """
+  Apply multiple filter conditions using `OR` logic.
+  """
+  _or: [User_Filter!]
+  """
+  ✨ Generated from Field `User`.`id` of type `UUID!`
+  """
+  id: UUID_Filter
+  """
+  ✨ Generated from Field `User`.`bio` of type `String`
+  """
+  bio: String_Filter
+  """
+  ✨ Generated from Field `User`.`courses` of type `[String]`
+  """
+  courses: String_ListFilter
+  """
+  ✨ Generated from Field `User`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: Timestamp_Filter
+  """
+  ✨ Generated from Field `User`.`displayName` of type `String!`
+  """
+  displayName: String_Filter
+  """
+  ✨ Generated from Field `User`.`email` of type `String!`
+  """
+  email: String_Filter
+  """
+  ✨ Generated from Field `User`.`photoUrl` of type `String`
+  """
+  photoUrl: String_Filter
+  """
+  ✨ Generated from Field `User`.`university` of type `String!`
+  """
+  university: String_Filter
+  """
+  ✨ Generated from Field `User`.`groupMembers_on_user` of type `[GroupMember!]!`
+  """
+  groupMembers_on_user: GroupMember_ListFilter
+  """
+  ✨ Generated from Field `User`.`meetups_on_organizer` of type `[Meetup!]!`
+  """
+  meetups_on_organizer: Meetup_ListFilter
+  """
+  ✨ Generated from Field `User`.`studyGroups_on_creator` of type `[StudyGroup!]!`
+  """
+  studyGroups_on_creator: StudyGroup_ListFilter
+  """
+  ✨ Generated from Field `User`.`tasks_on_assignedTo` of type `[Task!]!`
+  """
+  tasks_on_assignedTo: Task_ListFilter
+  """
+  ✨ Generated from Field `User`.`studyGroups_via_GroupMember` of type `[StudyGroup!]!`
+  """
+  studyGroups_via_GroupMember: StudyGroup_ListFilter
+}
+"""
+✨ Generated first-row input type for table 'User'. This input selects the first row matching the filter criteria, ordered according to the specified conditions.
+"""
+input User_FirstRow {
+  """
+  Order the result by the specified fields.
+  """
+  orderBy: [User_Order!]
+  """
+  Filters rows based on the specified conditions.
+  """
+  where: User_Filter
+}
+"""
+✨ Generated having input type for table 'User'. This input allows you to filter groups during aggregate queries using various conditions. Use `_or`, `_and`, and `_not` to compose complex filters.
+"""
+input User_Having {
+  """
+  Apply multiple Having conditions using `AND` logic.
+  """
+  _and: [User_Having!]
+  """
+  Whether to apply DISTINCT to the aggregate function.
+  """
+  _distinct: Boolean
+  """
+  Negate the result of the provided Having condition.
+  """
+  _not: User_Having
+  """
+  Apply multiple Having conditions using `OR` logic.
+  """
+  _or: [User_Having!]
+  """
+  ✨ Generated from Field `User`.`_count` of type `Int!`
+  """
+  _count: Int_Filter
+  """
+  ✨ Generated from Field `User`.`bio_count` of type `Int!`
+  """
+  bio_count: Int_Filter
+  """
+  ✨ Generated from Field `User`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: Int_Filter
+  """
+  ✨ Generated from Field `User`.`displayName_count` of type `Int!`
+  """
+  displayName_count: Int_Filter
+  """
+  ✨ Generated from Field `User`.`email_count` of type `Int!`
+  """
+  email_count: Int_Filter
+  """
+  ✨ Generated from Field `User`.`id_count` of type `Int!`
+  """
+  id_count: Int_Filter
+  """
+  ✨ Generated from Field `User`.`photoUrl_count` of type `Int!`
+  """
+  photoUrl_count: Int_Filter
+  """
+  ✨ Generated from Field `User`.`university_count` of type `Int!`
+  """
+  university_count: Int_Filter
+  """
+  ✨ Generated from Field `User`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: Timestamp_Filter
+  """
+  ✨ Generated from Field `User`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: Timestamp_Filter
+}
+"""
+✨ Generated key input type for table 'User'. It represents the primary key fields used to uniquely identify a row in the table.
+"""
+input User_Key {
+  """
+  ✨ Generated from Field `User`.`id` of type `UUID!`
+  """
+  id: UUID
+  """
+  ✨ `_expr` server value variant of `id` (✨ Generated from Field `User`.`id` of type `UUID!`)
+  """
+  id_expr: UUID_Expr
+}
+"""
+✨ Generated list filter input type for table 'User'. This input applies filtering logic based on the count or existence of related objects that matches certain criteria.
+"""
+input User_ListFilter {
+  """
+  The desired number of objects that match the condition (defaults to at least one).
+  """
+  count: Int_Filter = {gt:0}
+  """
+  Condition of the related objects to filter for.
+  """
+  exist: User_Filter
+}
+"""
+✨ Generated order input type for table 'User'. This input defines the sorting order of rows in query results based on one or more fields.
+"""
+input User_Order {
+  """
+  ✨ Generated from Field `User`.`id` of type `UUID!`
+  """
+  id: OrderDirection
+  """
+  ✨ Generated from Field `User`.`bio` of type `String`
+  """
+  bio: OrderDirection
+  """
+  ✨ Generated from Field `User`.`createdAt` of type `Timestamp!`
+  """
+  createdAt: OrderDirection
+  """
+  ✨ Generated from Field `User`.`displayName` of type `String!`
+  """
+  displayName: OrderDirection
+  """
+  ✨ Generated from Field `User`.`email` of type `String!`
+  """
+  email: OrderDirection
+  """
+  ✨ Generated from Field `User`.`photoUrl` of type `String`
+  """
+  photoUrl: OrderDirection
+  """
+  ✨ Generated from Field `User`.`university` of type `String!`
+  """
+  university: OrderDirection
+  """
+  ✨ Generated from Field `User`.`_count` of type `Int!`
+  """
+  _count: OrderDirection
+  """
+  ✨ Generated from Field `User`.`bio_count` of type `Int!`
+  """
+  bio_count: OrderDirection
+  """
+  ✨ Generated from Field `User`.`createdAt_count` of type `Int!`
+  """
+  createdAt_count: OrderDirection
+  """
+  ✨ Generated from Field `User`.`displayName_count` of type `Int!`
+  """
+  displayName_count: OrderDirection
+  """
+  ✨ Generated from Field `User`.`email_count` of type `Int!`
+  """
+  email_count: OrderDirection
+  """
+  ✨ Generated from Field `User`.`id_count` of type `Int!`
+  """
+  id_count: OrderDirection
+  """
+  ✨ Generated from Field `User`.`photoUrl_count` of type `Int!`
+  """
+  photoUrl_count: OrderDirection
+  """
+  ✨ Generated from Field `User`.`university_count` of type `Int!`
+  """
+  university_count: OrderDirection
+  """
+  ✨ Generated from Field `User`.`createdAt_min` of type `Timestamp`
+  """
+  createdAt_min: OrderDirection
+  """
+  ✨ Generated from Field `User`.`createdAt_max` of type `Timestamp`
+  """
+  createdAt_max: OrderDirection
+}

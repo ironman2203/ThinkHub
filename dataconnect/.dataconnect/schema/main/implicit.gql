@@ -1,0 +1,54 @@
+extend type GroupMember {
+  """
+  ✨ Implicit foreign key field based on `GroupMember`.`user`. It must match the value of `User`.`id`. See `@ref` for how to customize it.
+  """
+  userId: UUID! @fdc_generated(from: "GroupMember.user", purpose: IMPLICIT_REF_FIELD)
+  """
+  ✨ Implicit foreign key field based on `GroupMember`.`studyGroup`. It must match the value of `StudyGroup`.`id`. See `@ref` for how to customize it.
+  """
+  studyGroupId: UUID! @fdc_generated(from: "GroupMember.studyGroup", purpose: IMPLICIT_REF_FIELD)
+}
+extend type Meetup {
+  """
+  ✨ Implicit primary key field. It's a UUID column default to a generated new value. See `@table` for how to customize it.
+  """
+  id: UUID! @default(expr: "uuidV4()") @fdc_generated(from: "Meetup", purpose: IMPLICIT_KEY_FIELD)
+  """
+  ✨ Implicit foreign key field based on `Meetup`.`organizer`. It must match the value of `User`.`id`. See `@ref` for how to customize it.
+  """
+  organizerId: UUID @fdc_generated(from: "Meetup.organizer", purpose: IMPLICIT_REF_FIELD)
+  """
+  ✨ Implicit foreign key field based on `Meetup`.`studyGroup`. It must match the value of `StudyGroup`.`id`. See `@ref` for how to customize it.
+  """
+  studyGroupId: UUID @fdc_generated(from: "Meetup.studyGroup", purpose: IMPLICIT_REF_FIELD)
+}
+extend type StudyGroup {
+  """
+  ✨ Implicit primary key field. It's a UUID column default to a generated new value. See `@table` for how to customize it.
+  """
+  id: UUID! @default(expr: "uuidV4()") @fdc_generated(from: "StudyGroup", purpose: IMPLICIT_KEY_FIELD)
+  """
+  ✨ Implicit foreign key field based on `StudyGroup`.`creator`. It must match the value of `User`.`id`. See `@ref` for how to customize it.
+  """
+  creatorId: UUID @fdc_generated(from: "StudyGroup.creator", purpose: IMPLICIT_REF_FIELD)
+}
+extend type Task {
+  """
+  ✨ Implicit primary key field. It's a UUID column default to a generated new value. See `@table` for how to customize it.
+  """
+  id: UUID! @default(expr: "uuidV4()") @fdc_generated(from: "Task", purpose: IMPLICIT_KEY_FIELD)
+  """
+  ✨ Implicit foreign key field based on `Task`.`assignedTo`. It must match the value of `User`.`id`. See `@ref` for how to customize it.
+  """
+  assignedToId: UUID @fdc_generated(from: "Task.assignedTo", purpose: IMPLICIT_REF_FIELD)
+  """
+  ✨ Implicit foreign key field based on `Task`.`studyGroup`. It must match the value of `StudyGroup`.`id`. See `@ref` for how to customize it.
+  """
+  studyGroupId: UUID @fdc_generated(from: "Task.studyGroup", purpose: IMPLICIT_REF_FIELD)
+}
+extend type User {
+  """
+  ✨ Implicit primary key field. It's a UUID column default to a generated new value. See `@table` for how to customize it.
+  """
+  id: UUID! @default(expr: "uuidV4()") @fdc_generated(from: "User", purpose: IMPLICIT_KEY_FIELD)
+}
